@@ -8,7 +8,7 @@ I will note, this doesn't let the documentation be as localized as everything-in
 
 ## Table of Contents
 
-- [Index](/index.md)
+- [Home](/Home.md)
 - [Modules](/modules.md)
 - [Classes](/classes.md)
 - [RGB LED](/rgb-led.md)
